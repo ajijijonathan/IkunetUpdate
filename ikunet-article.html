@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ikunet –Article</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="ikunet-style.css"/>
+</head>
+<body>
+
+  <!-- ── Animated background layers ─────────────────────── -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="grid-overlay"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="orb orb-4"></div>
+
+  <!-- ── Page content ────────────────────────────────────── -->
+  <div class="page-wrap">
+
+    <div class="hero">
+      <div class="tag">Lujora Technologies · Innovation</div>
+      <h1>What If You Never Needed the Internet<br/>to <em>Stay Connected?</em></h1>
+      <p class="hero-sub">Introducing <span>ikunet</span> — offline wireless communication, reimagined.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="article">
+
+      <div class="section zoom-target">
+        <p>We live in a world obsessed with bandwidth, data plans, and 5G rollouts. But what happens when you're in a remote village, a disaster zone, an industrial site with no router, or simply a location where the internet infrastructure hasn't caught up yet?</p>
+        <p><strong>That's the gap ikunet was built to close.</strong></p>
+      </div>
+
+      <div class="section zoom-target">
+        <h2><span class="ico">📡</span> The Problem We're Solving</h2>
+        <p>Billions of people still live in areas with unreliable or completely absent internet connectivity. Beyond accessibility, there are critical scenarios — emergency response, off-grid deployments, secure local networks — where depending on the internet is simply not an option.</p>
+        <p>Traditional solutions are expensive, complex, or tied to proprietary infrastructure. We asked a different question: <strong>can we build a wireless communication system from the ground up that works without any external network?</strong></p>
+        <div class="highlight zoom-target">
+          "Connectivity shouldn't be a privilege gated behind infrastructure. ikunet is our answer to that."
+        </div>
+      </div>
+
+      <div class="section zoom-target">
+        <h2><span class="ico">⚡</span> What is ikunet?</h2>
+        <p>ikunet is a <strong>wireless communication device</strong> built on two powerful open technologies — <strong>LoRa (Long Range Radio)</strong> and the <strong>ESP32 microcontroller</strong>. Together, they create a self-contained mesh network that lets devices communicate over significant distances without needing Wi-Fi, cellular data, or any internet connection whatsoever.</p>
+        <p>Paired with a <strong>local web dashboard accessible via IP address</strong>, ikunet gives users a clean, intuitive chat interface that runs entirely on the device's own network — no cloud, no servers, no data bills.</p>
+        <div class="pills zoom-target">
+          <div class="pill"><span>🔌</span> Zero internet dependency</div>
+          <div class="pill"><span>📶</span> LoRa long-range radio</div>
+          <div class="pill"><span>🖥️</span> IP-based chat dashboard</div>
+          <div class="pill"><span>🔧</span> ESP32 powered</div>
+          <div class="pill"><span>🛜</span> Local mesh network</div>
+          <div class="pill"><span>🔐</span> Fully offline &amp; private</div>
+        </div>
+      </div>
+
+      <div class="section zoom-target">
+        <h2><span class="ico">🌍</span> Why This Matters — Especially in Africa</h2>
+        <p>Nigeria and much of sub-Saharan Africa have a complex relationship with connectivity. Urban centres are increasingly well-served, but rural communities, construction sites, farms, hospitals, and schools in underserved areas remain cut off.</p>
+        <p>ikunet is designed with these realities in mind. A device that requires no SIM card, no Wi-Fi password, and no monthly subscription — just power it on and you have a local communication network. <strong>That's a transformative proposition.</strong></p>
+        <p>Beyond Africa, the use cases are global: remote research stations, military field operations, underground facilities, event coordination in rural areas, and emergency response teams all stand to benefit.</p>
+      </div>
+
+      <div class="section zoom-target">
+        <h2><span class="ico">🛠️</span> Built for Developers &amp; Makers Too</h2>
+        <p>Under the hood, ikunet is a showcase of what's possible when you combine lean, powerful hardware with thoughtful software design. For the developer and engineering community, ikunet represents an exciting open frontier:</p>
+        <p>The <strong>ESP32</strong> is one of the most capable and affordable microcontrollers available today — dual-core, Wi-Fi + Bluetooth capable, and with a rich ecosystem. Pair that with <strong>LoRa's ability to transmit data kilometres away on minimal power</strong>, and you have the makings of a robust IoT backbone.</p>
+        <p>The onboard dashboard is served directly from the device — no app download required. Connect to the ikunet IP address from any browser on the local network and you're instantly in a real-time chat environment. Clean, simple, effective.</p>
+        <div class="stats zoom-target">
+          <div class="stat">
+            <div class="stat-num">0</div>
+            <div class="stat-label">Internet Required</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">km+</div>
+            <div class="stat-label">LoRa Range</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">ESP32</div>
+            <div class="stat-label">Core Hardware</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">Local</div>
+            <div class="stat-label">IP Dashboard</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section zoom-target">
+        <h2><span class="ico">🚀</span> What's Next for ikunet</h2>
+        <p>This is just the beginning. We are actively developing ikunet with a roadmap that includes multi-node mesh networking for extended coverage, encrypted messaging for high-security environments, hardware packaging for field deployment, and a developer API for integration into third-party systems.</p>
+        <p>We are open to conversations with <strong>investors</strong> who see the infrastructure gap in emerging markets, <strong>NGOs and development organisations</strong> looking for last-mile communication tools, and <strong>enterprise partners</strong> who need secure, off-grid local networks.</p>
+        <p>If you're a developer or hardware enthusiast who wants to build on top of or contribute to ikunet, we'd love to hear from you too.</p>
+      </div>
+
+      <div class="section zoom-target">
+        <h2><span class="ico">💬</span> Let's Connect</h2>
+        <p>The future of communication isn't just faster — it's more <em>resilient</em>, more <em>accessible</em>, and more <em>independent</em>. ikunet is our step toward that future.</p>
+        <p>If this resonates with you — whether you're an investor, a potential user, a fellow builder, or simply someone who believes technology should work for everyone — <strong>let's talk.</strong></p>
+        <p>Drop a comment, send a message, or reach out directly. The network starts with one connection.</p>
+      </div>
+
+      <div class="cta zoom-target">
+        <h3>Building the internet-free internet.</h3>
+        <p>ikunet by Lujora Technologies · Wireless communication for the unconnected world.</p>
+        <div class="cta-author">
+          <div class="avatar">IG</div>
+          <div class="author-info">
+            <div class="author-name">Igyem · Founder, Lujora Technologies</div>
+            <div class="author-role">AI/ML Developer · Hardware Innovator · Nigeria</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /article -->
+  </div><!-- /page-wrap -->
+
+  <script>
+    /* ================================================================
+       BACKGROUND CANVAS — floating nodes + signal wave lines
+    ================================================================ */
+    const canvas = document.getElementById('bg-canvas');
+    const ctx = canvas.getContext('2d');
+
+    function resize() {
+      canvas.width  = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    // Node class — small glowing dots drifting around
+    class Node {
+      constructor() { this.reset(true); }
+      reset(init) {
+        this.x  = Math.random() * canvas.width;
+        this.y  = init ? Math.random() * canvas.height : canvas.height + 10;
+        this.r  = Math.random() * 1.8 + 0.5;
+        this.vx = (Math.random() - 0.5) * 0.4;
+        this.vy = -(Math.random() * 0.6 + 0.2);
+        this.alpha = Math.random() * 0.6 + 0.2;
+        this.color = Math.random() < 0.5 ? '0,229,160' : Math.random() < 0.5 ? '0,150,255' : '162,89,255';
+        this.pulse = Math.random() * Math.PI * 2;
+      }
+      update() {
+        this.x += this.vx;
+        this.y += this.vy;
+        this.pulse += 0.04;
+        if (this.y < -10) this.reset(false);
+      }
+      draw() {
+        const a = this.alpha * (0.7 + 0.3 * Math.sin(this.pulse));
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${this.color},${a})`;
+        ctx.fill();
+      }
+    }
+
+    // Wave line class — horizontal signal waves that drift upward
+    class WaveLine {
+      constructor() { this.reset(true); }
+      reset(init) {
+        this.y      = init ? Math.random() * canvas.height : canvas.height + 20;
+        this.speed  = Math.random() * 0.5 + 0.15;
+        this.amp    = Math.random() * 18 + 6;
+        this.freq   = Math.random() * 0.008 + 0.003;
+        this.phase  = Math.random() * Math.PI * 2;
+        this.alpha  = Math.random() * 0.08 + 0.02;
+        this.color  = Math.random() < 0.5 ? '0,229,160' : '0,150,255';
+        this.width  = Math.random() * 1.2 + 0.3;
+      }
+      update() {
+        this.y     -= this.speed;
+        this.phase += 0.012;
+        if (this.y < -30) this.reset(false);
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.strokeStyle = `rgba(${this.color},${this.alpha})`;
+        ctx.lineWidth = this.width;
+        for (let x = 0; x <= canvas.width; x += 4) {
+          const yOff = Math.sin(x * this.freq + this.phase) * this.amp;
+          x === 0 ? ctx.moveTo(x, this.y + yOff) : ctx.lineTo(x, this.y + yOff);
+        }
+        ctx.stroke();
+      }
+    }
+
+    // Connection lines between close nodes
+    function drawConnections(nodes) {
+      const maxDist = 120;
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const dx = nodes[i].x - nodes[j].x;
+          const dy = nodes[i].y - nodes[j].y;
+          const d  = Math.sqrt(dx*dx + dy*dy);
+          if (d < maxDist) {
+            const a = (1 - d / maxDist) * 0.08;
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(0,229,160,${a})`;
+            ctx.lineWidth = 0.5;
+            ctx.moveTo(nodes[i].x, nodes[i].y);
+            ctx.lineTo(nodes[j].x, nodes[j].y);
+            ctx.stroke();
+          }
+        }
+      }
+    }
+
+    const nodes     = Array.from({ length: 70 }, () => new Node());
+    const waveLines = Array.from({ length: 12 }, () => new WaveLine());
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      waveLines.forEach(w => { w.update(); w.draw(); });
+      drawConnections(nodes);
+      nodes.forEach(n => { n.update(); n.draw(); });
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    /* ================================================================
+       SIGNAL RINGS — burst on scroll milestones
+    ================================================================ */
+    let lastRingScroll = -999;
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+
+      // Ring burst every 300px of scroll
+      if (scrollY - lastRingScroll > 300) {
+        lastRingScroll = scrollY;
+        spawnRings();
+      }
+
+      // Hero parallax zoom
+      const hero  = document.querySelector('.hero');
+      const heroH = hero.offsetHeight;
+      if (scrollY < heroH * 1.5) {
+        const progress = scrollY / heroH;
+        hero.style.transform      = `scale(${1 + progress * 0.1})`;
+        hero.style.opacity        = `${1 - progress * 0.55}`;
+        hero.style.transformOrigin = 'center top';
+      }
+    }, { passive: true });
+
+    function spawnRings() {
+      const cx = Math.random() * window.innerWidth;
+      const cy = Math.random() * window.innerHeight;
+      const sizes = [80, 160, 260, 380];
+      sizes.forEach((size, i) => {
+        const ring = document.createElement('div');
+        ring.className = 'signal-ring';
+        ring.style.cssText = `
+          width: ${size}px; height: ${size}px;
+          left: ${cx}px; top: ${cy}px;
+          animation-delay: ${i * 0.18}s;
+          border-color: rgba(${i % 2 === 0 ? '0,229,160' : '0,150,255'},0.3);
+        `;
+        document.body.appendChild(ring);
+        setTimeout(() => ring.remove(), 2600);
+      });
+    }
+
+    /* ================================================================
+       SCROLL ZOOM — sections
+    ================================================================ */
+    const zoomTargets = document.querySelectorAll('.zoom-target');
+    zoomTargets.forEach(el => el.classList.add('zoom-hidden'));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove('zoom-hidden');
+          entry.target.classList.add('zoom-visible');
+        } else {
+          const rect = entry.target.getBoundingClientRect();
+          if (rect.top > window.innerHeight) {
+            entry.target.classList.remove('zoom-visible');
+            entry.target.classList.add('zoom-hidden');
+          }
+        }
+      });
+    }, { threshold: 0.10, rootMargin: '0px 0px -30px 0px' });
+
+    zoomTargets.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
